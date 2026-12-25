@@ -1,0 +1,17 @@
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\client\PublicJobApiClient.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\controller\JobSearchController.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\dto\JobImportRequest.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\dto\JobSearchRequest.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\dto\JobUpdateRequest.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\dto\ParsedJsonRequest.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\entity\JobPosting.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\entity\JobStatus.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\exception\GlobalExceptionHandler.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\exception\ResourceNotFoundException.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\JobScraperApplication.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\model\TargetCountry.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\repository\JobPostingRepository.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\service\JobScraperService.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\service\ResumeFileLoader.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\service\ResumeMatcherService.java
+C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\src\main\java\com\jobpilot\scraper\service\SponsorshipAndContactExtractor.java

@@ -1,0 +1,30 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: job-scraper-service
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:job_hunter}?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: ${DB_USER:root}
+    password: ${DB_PASS:Mymysql@13579}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+app:
+  resume:
+    directory: ${RESUME_DIR:C:\JAISON'S FILES\Resume_Updated}
+  scraper:
+    arbeitnow-url: https://www.arbeitnow.com/api/job-board-api
+    remotive-url: https://remotive.com/api/remote-jobs
+    mycareersfuture-url: https://api.mycareersfuture.gov.sg/v2/jobs
+    linkedin-guest-url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search
+    himalayas-url: https://himalayas.app/jobs/api
+    jobicy-url: https://jobicy.com/api/v2/remote-jobs
+    workingnomads-url: https://www.workingnomads.com/api/exposed_jobs/

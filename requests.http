@@ -1,0 +1,72 @@
+@baseUrl = http://localhost:8090
+
+### 1. Save Default Resume Template
+POST {{baseUrl}}/api/v1/templates
+Content-Type: application/json
+
+{
+  "name": "Default Java Backend Resume",
+  "type": "RESUME",
+  "isDefault": true,
+  "content": "# Alex Developer\nBengaluru, India | alex.dev@example.com | github.com/alexdev\n\n## Summary\nBackend Software Engineer with 5+ years of experience building scalable REST APIs and event-driven microservices in Java 17, Spring Boot, and MySQL.\n\n## Technical Skills\n- **Languages:** Java 17, SQL\n- **Frameworks:** Spring Boot 3, Spring Data JPA, Spring Cloud Gateway, Spring Security\n- **Databases:** MySQL 8, Redis\n- **Tools:** Maven, Docker, Git, JUnit 5, Mockito\n\n## Experience\n### Senior Java Developer — FinTech Corp (2022 - Present)\n- Designed and maintained high-throughput Spring Boot microservices handling payment reconciliation.\n- Optimized MySQL queries and JPA fetch plans, reducing P95 API latency by 35%.\n\n### Software Engineer — CloudApps Ltd (2020 - 2022)\n- Built RESTful services with Spring Boot and integrated third-party webhooks.\n\n## Education\n- B.Tech in Computer Science"
+}
+
+### 2. Save Default Cover Letter Template
+POST {{baseUrl}}/api/v1/templates
+Content-Type: application/json
+
+{
+  "name": "Default Cover Letter",
+  "type": "COVER_LETTER",
+  "isDefault": true,
+  "content": "# Cover Letter\n\nDear Hiring Team,\n\nI am writing to express my interest in the backend engineering role at your company. With over 5 years of hands-on experience designing production microservices using Java, Spring Boot, and relational databases, I am excited about the opportunity to contribute to your engineering team.\n\nIn my current role, I focus on clean API design, reliability, and performance tuning across distributed services. I would welcome the chance to discuss how my background aligns with your team's goals.\n\nSincerely,\nAlex Developer"
+}
+
+### 3. Verify Default Resume Template
+GET {{baseUrl}}/api/v1/templates/default/RESUME
+
+### 4. Search Public Jobs (Arbeitnow + RemoteOK) and Persist Matches
+# @name searchJobs
+POST {{baseUrl}}/api/v1/jobs/search
+Content-Type: application/json
+
+{
+  "techStack": ["Java", "Spring Boot", "Microservices"],
+  "country": "India",
+  "limit": 10
+}
+
+### 5. List All Saved Jobs
+# @name listJobs
+GET {{baseUrl}}/api/v1/jobs
+
+### 6. Get First Job Posting Details
+@jobId = {{searchJobs.response.body.$[0].id}}
+GET {{baseUrl}}/api/v1/jobs/{{jobId}}
+
+### 7. Run Sequential 3-Stage Ollama Pipeline (Parse -> Fit Score -> Tailored Resume & Cover Letter)
+# @name generateDocs
+POST {{baseUrl}}/api/v1/generate/{{jobId}}
+Content-Type: application/json
+
+{
+  "includeCoverLetter": true
+}
+
+### 8. Export Tailored Resume to ATS-Friendly PDF
+POST {{baseUrl}}/api/v1/export/pdf
+Content-Type: application/json
+
+{
+  "fileName": "tailored-resume.pdf",
+  "markdownContent": "{{generateDocs.response.body.tailoredResumeMarkdown}}"
+}
+
+### 9. Export Tailored Cover Letter to ATS-Friendly PDF
+POST {{baseUrl}}/api/v1/export/pdf
+Content-Type: application/json
+
+{
+  "fileName": "tailored-cover-letter.pdf",
+  "markdownContent": "{{generateDocs.response.body.coverLetterMarkdown}}"
+}

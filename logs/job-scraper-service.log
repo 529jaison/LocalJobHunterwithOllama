@@ -1,0 +1,43 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-24T15:58:26.874+05:30  INFO 4204 --- [job-scraper-service] [           main] c.j.scraper.JobScraperApplication        : Starting JobScraperApplication v1.0.0-SNAPSHOT using Java 25.0.4.1 with PID 4204 (C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\job-scraper-service\target\job-scraper-service-1.0.0-SNAPSHOT.jar started by HP in C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER)
+2026-12-24T15:58:26.877+05:30  INFO 4204 --- [job-scraper-service] [           main] c.j.scraper.JobScraperApplication        : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T15:58:27.328+05:30  INFO 4204 --- [job-scraper-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24T15:58:27.366+05:30  INFO 4204 --- [job-scraper-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 31 ms. Found 1 JPA repository interface.
+2026-12-24T15:58:27.816+05:30  INFO 4204 --- [job-scraper-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-24T15:58:27.828+05:30  INFO 4204 --- [job-scraper-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T15:58:27.829+05:30  INFO 4204 --- [job-scraper-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-12-24T15:58:27.857+05:30  INFO 4204 --- [job-scraper-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-24T15:58:27.858+05:30  INFO 4204 --- [job-scraper-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 949 ms
+2026-12-24T15:58:27.999+05:30  INFO 4204 --- [job-scraper-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24T15:58:28.048+05:30  INFO 4204 --- [job-scraper-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-24T15:58:28.081+05:30  INFO 4204 --- [job-scraper-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-24T15:58:28.353+05:30  INFO 4204 --- [job-scraper-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24T15:58:28.386+05:30  INFO 4204 --- [job-scraper-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T15:58:28.513+05:30  INFO 4204 --- [job-scraper-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@639cb788
+2026-12-24T15:58:28.515+05:30  INFO 4204 --- [job-scraper-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T15:58:28.542+05:30  WARN 4204 --- [job-scraper-service] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-24T15:58:28.543+05:30  WARN 4204 --- [job-scraper-service] [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-12-24T15:58:29.100+05:30  INFO 4204 --- [job-scraper-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24T15:58:29.251+05:30  INFO 4204 --- [job-scraper-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24T15:58:29.875+05:30  INFO 4204 --- [job-scraper-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-24T15:58:29.889+05:30  INFO 4204 --- [job-scraper-service] [           main] c.j.scraper.JobScraperApplication        : Started JobScraperApplication in 3.354 seconds (process running for 3.663)
+2026-12-24T15:58:47.422+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-24T15:58:47.424+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-24T15:58:47.425+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-24T15:58:47.533+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-1] c.j.scraper.service.ResumeFileLoader     : Loaded resume for >=80% matching: C:\JAISON'S FILES\Resume_Updated\Jaison_Baby_FullStack_Resume.docx (3695 chars)
+2026-12-24T15:59:06.215+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-1] c.j.scraper.service.JobScraperService    : Search [[Java, Spring Boot, Microservices]] in India: 10 fetched -> 10 unique evaluated, 4 qualified (4 persisted), 6 below 80%, 0 outside-India skipped (no sponsorship/email)
+2026-12-24T16:04:34.612+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-5] c.j.scraper.service.JobScraperService    : Search [[Java, Spring Boot, Microservices]] in Gulf: 10 fetched -> 10 unique evaluated, 0 qualified (0 persisted), 7 below 80%, 3 outside-India skipped (no sponsorship/email)
+2026-12-24T16:05:06.723+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-2] c.j.scraper.service.JobScraperService    : Search [[Java, Spring Boot, Microservices]] in UAE: 6 fetched -> 6 unique evaluated, 0 qualified (0 persisted), 3 below 80%, 3 outside-India skipped (no sponsorship/email)
+2026-12-24T16:05:21.286+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-9] c.j.scraper.service.JobScraperService    : Search [[Java, Spring Boot, Microservices]] in UAE: 10 fetched -> 9 unique evaluated, 0 qualified (0 persisted), 6 below 80%, 3 outside-India skipped (no sponsorship/email)
+2026-12-24T16:13:33.301+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-7] c.j.scraper.service.JobScraperService    : Search [[Java, Spring Boot, Microservices]] in India: 9 fetched -> 9 unique evaluated, 3 qualified (3 persisted), 6 below 80%, 0 outside-India skipped (no sponsorship/email)
+2026-12-24T16:23:14.648+05:30  WARN 4204 --- [job-scraper-service] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m45s717ms807µs100ns).
+2026-12-24T16:23:48.081+05:30  INFO 4204 --- [job-scraper-service] [nio-8081-exec-9] c.j.scraper.service.JobScraperService    : Search [[Java, Spring Boot, Microservices]] in Australia: 11 fetched -> 11 unique evaluated, 0 qualified (0 persisted), 7 below 80%, 4 outside-India skipped (no sponsorship/email)

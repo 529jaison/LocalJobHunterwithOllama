@@ -1,0 +1,3 @@
+com\jobpilot\gateway\config\SpaRouterConfig.class
+com\jobpilot\gateway\exception\GlobalExceptionHandler.class
+com\jobpilot\gateway\ApiGatewayApplication.class

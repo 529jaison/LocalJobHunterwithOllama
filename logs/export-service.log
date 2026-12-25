@@ -1,0 +1,21 @@
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-24T15:15:55.269+05:30  INFO 3100 --- [export-service] [           main] c.j.export.ExportServiceApplication      : Starting ExportServiceApplication v1.0.0-SNAPSHOT using Java 25.0.4.1 with PID 3100 (C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER\export-service\target\export-service-1.0.0-SNAPSHOT.jar started by HP in C:\JAISON'S FILES\Project Works\AI_JOB_HUNTER)
+2026-12-24T15:15:55.273+05:30  INFO 3100 --- [export-service] [           main] c.j.export.ExportServiceApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T15:15:57.224+05:30  INFO 3100 --- [export-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2026-12-24T15:15:57.263+05:30  INFO 3100 --- [export-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T15:15:57.263+05:30  INFO 3100 --- [export-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-12-24T15:15:57.333+05:30  INFO 3100 --- [export-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-24T15:15:57.335+05:30  INFO 3100 --- [export-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1950 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-12-24T15:15:58.155+05:30  INFO 3100 --- [export-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2026-12-24T15:15:58.199+05:30  INFO 3100 --- [export-service] [           main] c.j.export.ExportServiceApplication      : Started ExportServiceApplication in 3.803 seconds (process running for 4.77)

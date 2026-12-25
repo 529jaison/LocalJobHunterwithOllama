@@ -1,0 +1,4 @@
+com\jobpilot\scraper\service\ResumeMatcherServiceTest.class
+com\jobpilot\scraper\model\TargetCountryTest.class
+com\jobpilot\scraper\service\JobScraperServiceTest.class
+com\jobpilot\scraper\service\SponsorshipAndContactExtractorTest.class
